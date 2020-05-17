@@ -71,6 +71,42 @@ Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django frame
 
 ## Architecture
 
+### Design philosophies
+
+#### Overall
+##### Loose coupling
+A fundamental goal of Django’s stack is loose coupling and tight cohesion. The various layers of the framework shouldn’t “know” about each other unless absolutely necessary.
+
+For example, the template system knows nothing about Web requests, the database layer knows nothing about data display and the view system doesn’t care which template system a programmer uses.
+
+Although Django comes with a full stack for convenience, the pieces of the stack are independent of another wherever possible.
+
+##### Less code
+Django apps should use as little code as possible; they should lack boilerplate. Django should take full advantage of Python’s dynamic capabilities, such as introspection.
+
+##### Quick development
+The point of a Web framework in the 21st century is to make the tedious aspects of Web development fast. Django should allow for incredibly quick Web development.
+
+##### Don’t repeat yourself (DRY)
+Every distinct concept and/or piece of data should live in one, and only one, place. Redundancy is bad. Normalization is good.
+
+The framework, within reason, should deduce as much as possible from as little as possible.
+
+##### Explicit is better than implicit
+This is a core Python principle listed in PEP 20, and it means Django shouldn’t do too much “magic.” Magic shouldn’t happen unless there’s a really good reason for it. Magic is worth using only if it creates a huge convenience unattainable in other ways, and it isn’t implemented in a way that confuses developers who are trying to learn how to use the feature.
+
+##### Consistency
+The framework should be consistent at all levels. Consistency applies to everything from low-level (the Python coding style used) to high-level (the “experience” of using Django).
+
+#### Models
+##### Explicit is better than implicit
+Fields shouldn’t assume certain behaviors based solely on the name of the field. This requires too much knowledge of the system and is prone to errors. Instead, behaviors should be based on keyword arguments and, in some cases, on the type of the field.
+
+##### Include all relevant domain logic
+Models should encapsulate every aspect of an “object,” following Martin Fowler’s Active Record design pattern.
+
+This is why both the data represented by a model and information about it (its human-readable name, options like default ordering, etc.) are defined in the model class; all the information needed to understand a given model should be stored in the model.
+
 Django follows a MVC- MVT architecture.
 
 ### MVC
