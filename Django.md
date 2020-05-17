@@ -134,7 +134,7 @@ Models should encapsulate every aspect of an “object,” following Martin Fowl
 
 This is why both the data represented by a model and information about it (its human-readable name, options like default ordering, etc.) are defined in the model class; all the information needed to understand a given model should be stored in the model.
 
-Django follows a MVC- MVT architecture.
+## MVC- MVT architecture.
 
 ### MVC
 
