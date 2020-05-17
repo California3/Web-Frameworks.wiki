@@ -69,7 +69,7 @@ The popular Reddit website has launched an online anonymous gift exchange and ga
 
 Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django framework. The site provides a virtual canvas that can be manipulated and zoomed in and out. This provides an entire view of the presentation, not a single slide.
 
-## Django Architecture
+## Architecture
 
 Django follows a MVC- MVT architecture.
 
