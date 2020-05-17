@@ -96,9 +96,9 @@ The popular Reddit website has launched an online anonymous gift exchange and ga
 
 Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django framework. The site provides a virtual canvas that can be manipulated and zoomed in and out. This provides an entire view of the presentation, not a single slide.
 
-## Architecture
 
-### Design philosophies
+
+## Design philosophies
 
 #### Overall
 ##### Loose coupling
@@ -134,7 +134,9 @@ Models should encapsulate every aspect of an “object,” following Martin Fowl
 
 This is why both the data represented by a model and information about it (its human-readable name, options like default ordering, etc.) are defined in the model class; all the information needed to understand a given model should be stored in the model.
 
-## MVC- MVT architecture.
+## Architecture
+
+Django follows a MVC- MVT architecture.
 
 ### MVC
 
