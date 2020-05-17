@@ -7,7 +7,7 @@ Frameworks: Django and SpringMVC
 Group Members:
 1. Zhang Yiqun(@YiqunZhang)
 2. Xu Yuang (@itwai)
-3. Zhao Yumeng (@Zhao-amber-ym)
+3. Zhao Yumeng (@15203438975)
 4. Song Shengjun (@songkoukou)
 5. Yang Zhuoqun (@Malcolm-Yang)
 6. Wang Yidan (@Oneydauh)
