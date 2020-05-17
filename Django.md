@@ -100,7 +100,7 @@ Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django frame
 
 ## Design philosophies
 
-#### Overall
+### Overall
 ##### Loose coupling
 A fundamental goal of Django’s stack is loose coupling and tight cohesion. The various layers of the framework shouldn’t “know” about each other unless absolutely necessary.
 
@@ -125,7 +125,7 @@ This is a core Python principle listed in PEP 20, and it means Django shouldn’
 ##### Consistency
 The framework should be consistent at all levels. Consistency applies to everything from low-level (the Python coding style used) to high-level (the “experience” of using Django).
 
-#### Models
+### Models
 ##### Explicit is better than implicit
 Fields shouldn’t assume certain behaviors based solely on the name of the field. This requires too much knowledge of the system and is prone to errors. Instead, behaviors should be based on keyword arguments and, in some cases, on the type of the field.
 
