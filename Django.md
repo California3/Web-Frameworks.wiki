@@ -1,4 +1,19 @@
 ## This page is about Django.
+
+## Origin and development
+
+Django is an open-source Web development framework written in Python language and designed according to MVC. It was written by a network development team in Lawrence City, Kansas State. It was born in the fall of 2003, when Adrian holovaty and Simon Willison, programmers of the Lawrence journal world newspaper, began programming in Python.
+At that time, their world online team produced and maintained several local news sites, and gradually developed in a fast-paced development environment unique to the press.
+These sites include ljworld.com, lawrence.com and kusports.com. The management requires that the whole program can be established quickly within the planned time. Therefore, Adrian and Simon have developed a time-saving network program development framework, which is the only way to complete the program before the deadline.
+In the summer of 2005, when the framework was developed, it had been used to build many world online sites. At that time, Jacob Kaplan moss in the world online group decided to release the framework as an open source software.
+In the next few years, Django is a perfect open source project with tens of thousands of users and contributors and widely spread in the world.
+The original world online developers (Adrian and Jacob) still master Django, but the development direction of Django is more affected by the community team.
+Django was born in the environment of news websites, so it provides many features (such as management background), which are very suitable for content websites, such as amazon.com, craigslist.org and washingtonpost.com, which provide dynamic, database driven information.
+(although Django is good at dynamic content management system, it doesn't mean that Django's main purpose is to create websites for dynamic content. There is a difference between being particularly efficient in some areas and being inefficient in others, and Django is equally efficient in others.)
+Django's origins have shaped the culture of its open source community. Because Django comes from real world code, not from a scientific research project or commercial product, it mainly focuses on solving problems encountered in web development and problems often encountered by Django developers.
+In this way, Django makes progress every day on the basis of the existing. The developers of the framework are very interested in making developers save time, write programs that are easier to maintain, and ensure the efficiency of program operation.
+Developers are motivated by their goals: save time and work happily.
+
 ## Application
 
 ### Basic Infomation
