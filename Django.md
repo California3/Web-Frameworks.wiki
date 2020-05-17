@@ -98,7 +98,7 @@ Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django frame
 
 
 
-## Design philosophies
+## Design Philosophies
 
 ### Overall
 ##### Loose coupling
