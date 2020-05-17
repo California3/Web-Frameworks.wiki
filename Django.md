@@ -1,7 +1,7 @@
 ## Say Hi
 This page is about Django.
 
-## Origin and Development
+## Origin And Development
 
 Django is an open-source Web development framework written in Python language and designed according to MVC. It was written by a network development team in Lawrence City, Kansas State. It was born in the fall of 2003, when Adrian holovaty and Simon Willison, programmers of the Lawrence journal world newspaper, began programming in Python.
 
