@@ -1,4 +1,73 @@
 ## This page is about Django.
+## Application
+
+### Basic Infomation
+Django mainly serves for Web development, so Django's future is closely related to the future development trend of Web development. Django, a traditional framework based on MVC development pattern, is very suitable for developing traditional websites based on PC, because it includes both back-end development (logic layer, database layer) and front-end development (such as template language, style). PC-based websites and responsive mobile websites will not disAPPear, but their importance will gradually decrease with the popularity of mobile app and small programs. Even for the development of traditional websites, Django has some advantages only in the background development. In the front end, it is still necessary to use popular JS frameworks such as Vue.js to develop excellent websites with strong interactivity and in line with future aesthetic trends.
+The Django framework was originally mainly used to develop websites, but with the development of mobile Internet, Python and Django are increasingly used in the background development languages of various mobile APP. There is usually only one background for modern Web APPlication web app, and then the clients are various (iOS, android, browser), and the development language of the clients is probably different from that of the background. At this time, we need the background to provide a standard data exchange format (JSON or XML) that can cross platforms and languages for front-end and back-end communication. This is the Web API (Network Interface). With the maturity of django-rest-framework, it becomes very easy to use Django as the background to provide REST-compliant Web API(json format data) to interact with different clients (iOS, android). The more popular development mode in recent years and the next few years is definitely separation of front and back ends. Modern Web APPlications such as web app or large websites are usually a backstage and then correspond to various clients (iOS, android, browser). Since the development language of the client is often different from that of the background, the background is required to provide a standard resource or data (such as Json format) that can cross platforms and languages for communication between the front and back ends. This is the role of Web API (Web Application Interface). Django itself cannot develop a Web API conforming to REST specifications, but with the help of django-rest-framework (DRF), it can quickly develop a Web API of excellent specifications. Therefore, we would like to thank DRF here, because it has a wider application prospect for Django and reduces the risk of being eliminated. Python is the soil Django lives on. At present, Python is still very hot in various fields of Web development, scientific computing and artificial intelligence. From this point of view, Django should have no crisis in the next five years.
+
+### Examples
+
+Due to Django's unique advantages, there are many popular websites built using Python on the Django framework. The following are some major sites built entirely or partially on Django.
+
+#### Disqus 
+
+![79184-5v4lc0trqga.png](https://www.6zgm.com/usr/uploads/2020/05/3789890040.png)
+
+It is one of the world's most popular hosting websites for blog comments. Disqus allows easy integration with most popular CMS (content management systems), such as WordPress. Django has more than 50 million users and can meet the needs of site owners to contact the community.
+
+#### Onion 
+
+![91288-e6hm6hpkbra.png](https://www.6zgm.com/usr/uploads/2020/05/1429815546.png)
+
+Onion website provides an online place for their satirical newspaper and Django provides a framework for it.
+
+#### Bitbucket 
+
+![65416-gi9gar8rbd9.png](https://www.6zgm.com/usr/uploads/2020/05/1632863223.png)
+
+Bitbucket is like GitHub, a version control repository hosting service. The only difference between Bitbucket and GitHub is that Bitbucket hosts the Mercurial repository while GitHub hosts the git repository. As millions of users are associated with BITBUCK, all services provided by BITBUCK (such as creating repositories, pushing code, adding collaborators, submitting, pulling requests, etc.) must be stable. Django runs the bitbucket website.
+
+#### Instagram
+
+![25041-g0e9kuhoy4v.png](https://www.6zgm.com/usr/uploads/2020/05/2749237800.png)
+
+Instagram is a social networking application specially created for those who like to share photos and videos with all their friends. At present, Instagram has many celebrities to keep in touch with fans. The Django framework is also running Instagram.
+
+#### Mozilla's help page
+
+![43518-z1jgrjkzl8j.png](https://www.6zgm.com/usr/uploads/2020/05/3976634205.png)
+
+Mozilla browser is the second most widely used browser in the world after Google Chrome. Now Mozilla's help page is built using the Django framework.
+
+#### Pinterest
+
+![22471-xbggvnwpboc.png](https://www.6zgm.com/usr/uploads/2020/05/224573907.png)
+
+Millions of users around the world have discovered their new ideas and inspiration from Pinterest. Pinterest is using the Django framework (modified according to its requirements) to run it.
+
+#### NASA's official website
+
+![84599-q8crck6vo3j.png](https://www.6zgm.com/usr/uploads/2020/05/2600706726.png)
+
+NASA's official website is a place where thousands of users visit and view news, images, videos and podcasts provided by premiere agencies. Django has developed specific parts of NASA's official website.
+
+#### Washington Post website
+
+![97058-lz03wfxaweo.png](https://www.6zgm.com/usr/uploads/2020/05/1772046197.png)
+
+If there is only one influential newspaper in the world, it must be the Washington Post. The Washington Post website is a popular online news source accompanying their daily newspapers. The Django Web framework can easily handle its large number of views and traffic.
+
+#### Reddit 
+
+![96178-2vneap51ph8.png](https://www.6zgm.com/usr/uploads/2020/05/2025552160.png)
+
+The popular Reddit website has launched an online anonymous gift exchange and gathering platform called Reddit Gifts. The website connects users from all over the world and promotes gift exchange between them. Django Web framework enhances its functions.
+
+#### Prezi 
+
+![11984-v0l37mn33l.png](https://www.6zgm.com/usr/uploads/2020/05/799967662.png)
+
+Prezi is a cloud-based alternative to Microsoft PowerPoint based on Django framework. The site provides a virtual canvas that can be manipulated and zoomed in and out. This provides an entire view of the presentation, not a single slide.
 
 ## Django Architecture
 
