@@ -1,4 +1,4 @@
-## HelloWorld
+## Hi
 This page is about Django.
 
 ## Origin and development
