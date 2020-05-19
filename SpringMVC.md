@@ -55,7 +55,7 @@ The structure is loose, almost all kinds of views can be used in Spring MVCLoose
 This picture can clearly show the whole Framwork and how to work.
 
 ![](https://github.com/California3/Web-Frameworks/blob/master/004.png)
-[Reprint, please indicate the source: This article address: ](http://elf8848.iteye.com/blog/875830)
+[Reprint, please indicate the source: This article address: http://elf8848.iteye.com/blog/875830](http://elf8848.iteye.com/blog/875830)
 
 
 
