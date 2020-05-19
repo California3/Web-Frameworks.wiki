@@ -196,6 +196,5 @@ In Django, the part of the controller that accepts user input is handled by the 
 | The Model, or data access layer                                                                                | handles all transactions related to the data: how it is accessed, how it is validated, what behaviors are included, and the relationships between the data\. |
 | Templates, or presentation layers                                                                              | handle performance\-related decisions about how to display in a page or other type of document\.                                                             |
 | View, the logic that allows the business logic layer to access the model and retrieve the appropriate template | Bridge between model and template\.                                                                                                                          |
-|                                                                                                                |                                                                                                                                                              |
 
 
