@@ -212,7 +212,7 @@ the relative definition of Java can be their own constraints and configuration, 
 
 Django can build projects from scaffolding, build modules, create databases from models, and **create database migration tasks**.
 
-### Development Processes And Templates
+### Development processes and templates
 
 Django can generate module code by command, while Java can’t. Some common ListView, DetailView, and TemplateView are also encapsulated in the development of Django to reduce the amount of code being developed. After generating the module code, Django can register with admin.py in app via @through the definition of the built-in Model layer to enter the background management of the system. The web interface can manage data without any development. This, I believe, is one of the most powerful and maligned aspects of Django. The advantage is that the model can be injected into the management platform without any code development. Only need to configure the fields of the model to achieve the CURD of the model, List page filter search. 
 
