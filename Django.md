@@ -133,14 +133,6 @@ Fields shouldn’t assume certain behaviors based solely on the name of the fiel
 Models should encapsulate every aspect of an “object,” following Martin Fowler’s Active Record design pattern.
 
 This is why both the data represented by a model and information about it (its human-readable name, options like default ordering, etc.) are defined in the model class; all the information needed to understand a given model should be stored in the model.
-## components 
-
-The core components of the Django framework are:
-1. Object relational mapping used to create the model;
-2. Design a better management interface for end users;
-3. URL design;
-4. Designer friendly template language;
-5. Caching system.
 
 ## Architecture
 
@@ -157,6 +149,37 @@ Model --  Model is used for storing and maintaining your data. It is the backe
 Views -- In Django templates, views are in html. View is all about the presentation and it is not at all aware of the backend. Whatever the user is seeing, it is referred to a view.
 
 Controller -- Controller is a business logic which will interact with the model and the view.
+
+#### Django's MVC based design
+
+The core components of the Django framework are:
+1. Object relational mapping used to create the model;
+
+ORM (object-relational mapping) : define your data model as a Python class. ORM connects the model to a relational database, and you get a database API that is very easy to use. You can also use raw SQL statements in Django.
+
+2. Design a better management interface for end users;
+
+Automated management interface: you don't have to spend a lot of work creating people management and updating content. Django comes with an ADMIN site, similar to a content management system.
+
+3. URL design;
+
+URL dispatch: using regular expressions to match urls, you can design arbitrary urls without the framework's specific constraints. Be as flexible as you like.
+
+4. Designer friendly template language;
+
+Template system: use Django's powerful and extensible template language to separate design, content, and Python code. And it's inheritable.
+
+5. Caching system.
+
+Cache system: can be hung in memory buffer or other framework to achieve super buffer - achieve the granularity you need.
+Session, user login and permission check, rapid development of user session function.
+
+6. Other
+
+Form processing: you can easily generate a variety of form models to achieve form validation. You can easily generate the corresponding form from the model instance you define.
+
+Internationalization: the built-in internationalization system facilitates the development of multi-language websites.
+
 
 ### MVT
 
