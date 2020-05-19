@@ -1,2 +1,4 @@
-## Our choice
+## Our Choice
 Django.
+
+## Our Reasons
