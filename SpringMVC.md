@@ -12,3 +12,13 @@ Below we make a comparison.
 For these reasons, and now SpringMVC in the industry has gradually replaced Struts2 ... so we learn SpringMVC on the one hand can let us keep up with the industry's trend framework, on the one hand SpringMVC is really very easy to use!It can be said that what Struts2 can do, SpringMVC can also do ...
 
 
+## SpringMVC workflow
+
+User sends request
+Requests are handled by the core controller
+The core controller finds the mapper, and the mapper looks at the request path
+The core controller then finds the adapter and sees which classes implement the Controller interface or the corresponding bean objectConvert, format, etc. the brought data
+Find our controller Action and return a ModelAndView object after processing the business
+Finally, use the view resolver to parse the ModelAndViewJump to the corresponding JSP / html page
+
+
