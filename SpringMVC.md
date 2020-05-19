@@ -20,13 +20,13 @@ _**C**_    stands for controllerWhat is the controller? The role of the controll
 
 User sends request
   
-Requests are handled by the core controller
+_**$**_Requests are handled by the core controller
   
-The core controller finds the mapper, and the mapper looks at the request path
+**_$_**The core controller finds the mapper, and the mapper looks at the request path
   
-The core controller then finds the adapter and sees which classes implement the Controller interface or the corresponding bean objectConvert, format, etc. the brought data
+_**$**_The core controller then finds the adapter and sees which classes implement the Controller interface or the corresponding bean objectConvert, format, etc. the brought data
   
-Find our controller Action and return a ModelAndView object after processing the business
+_**$**_Find our controller Action and return a ModelAndView object after processing the business
   
 Finally, use the view resolver to parse the ModelAndViewJump to the corresponding JSP / html page
 
