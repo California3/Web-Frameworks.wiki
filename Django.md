@@ -138,6 +138,14 @@ This is why both the data represented by a model and information about it (its h
 
 Django follows a MVC- MVT architecture.
 
+The core components of the Django framework are:
+1. Object relational mapping used to create the model;
+2. Design a better management interface for end users;
+3. URL design;
+4. Designer friendly template language;
+5. Caching system.
+
+
 ### MVC
 
 MVC stands for *Model View Controller*. It is used for developing the web publications, where we break the code into various segments. Here we have 3 segments, model view and a controller.
