@@ -18,3 +18,5 @@ Django.
 * Django comes with its own platform management system admin: only a few lines of configuration and code are needed to achieve a complete background data management control and the platform Django debug information is exhaustive, it is easy to find out where the code is wrong.
 
 * Django has many powerful plugins which are good with  UI development. While the SpringMVC is actually very good and with a very complete and rich feature set to develop and maintain code on the server side, it still doesn't provide any rich framework for building good user interfaces. 
+
+* Django has a great authentication and authorization system. It's easy to use and powerful. If using SpringMVC, it will be really complex and bloated.
