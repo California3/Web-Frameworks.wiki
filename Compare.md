@@ -21,6 +21,18 @@ Django.
 
 * Django has a great authentication and authorization system. It's easy to use and powerful. If using SpringMVC, it will be really complex and bloated.
 
+* Django has the advantages of perfect functions and complete elements: it comes with a large number of commonly used tools and frameworks (such as paging, auth, permission management) and is suitable for rapid development of enterprise websites.
+
+* Perfect Documents: After more than ten years of development and improvement, Django has a wide range of practical cases and perfect online documents. Developers can search online documents for solutions when encountering problems.
+
+* Powerful database access component: Django's Model layer has its own database ORM component, which enables developers to operate the database without learning SQL language. 
+
+* DJango's Advanced App Design Concept: App is pluggable and is a rare thought. No need, it can be deleted directly and has little influence on the whole system.
+
+* Bring your own platform management system admin: Only a few simple lines of configuration and code are needed to realize a complete background data management and control platform.
+
+* Django debug has detailed information: it is easy to find out where the code error is.
+
 
 ## coding experience
 * In terms of program structure, the relative definition of Java can be their own constraints and configuration, and can completely according to our own company's structure and habits to write. Django is also relatively similar, for static directory through the system's OS, path and setting configuration can specify the corresponding directory as a static directory or file upload directory and similar functions. 
